@@ -1,0 +1,21 @@
+# Виртуальное окружение и кэш Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Локальные настройки (у каждого свои)
+config.json
+
+# Данные работы и результаты
+data/logs/
+data/reports/
+data/cache/
+data/_test_tmp/
+results/
+dataset/
+*.tmp
+
+# IDE
+.idea/
+.vscode/

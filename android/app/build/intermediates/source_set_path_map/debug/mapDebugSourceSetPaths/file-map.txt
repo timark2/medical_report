@@ -1,0 +1,7 @@
+ru.medreport.app-pngs-0 F:\medical_report\android\app\build\generated\res\pngs\debug
+ru.medreport.app-resValues-1 F:\medical_report\android\app\build\generated\res\resValues\debug
+ru.medreport.app-packageDebugResources-2 F:\medical_report\android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+ru.medreport.app-packageDebugResources-3 F:\medical_report\android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+ru.medreport.app-debug-4 F:\medical_report\android\app\build\intermediates\merged_res\debug\mergeDebugResources
+ru.medreport.app-debug-5 F:\medical_report\android\app\src\debug\res
+ru.medreport.app-main-6 F:\medical_report\android\app\src\main\res

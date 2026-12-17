@@ -1,0 +1,7 @@
+#Tue Nov 10 13:03:50 MSK 2026
+base.1=F\:\\medical_report\\android\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\6\\classes.dex
+path.1=6/classes.dex
+base.0=F\:\\medical_report\\android\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=0/classes.dex
